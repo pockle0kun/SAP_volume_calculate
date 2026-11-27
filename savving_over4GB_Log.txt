@@ -1,0 +1,2 @@
+Stack is larger than 4GB. Most TIFF readers will only open the first image. Use this information to open as raw:
+name=Untitled, dir=, width=2864, height=2864, nImages=1184, offset=137651, gap=0, type=byte, byteOrder=big, format=0, url=, whiteIsZero=f, lutSize=256, comp=1, ranges=null, samples=1

@@ -1,0 +1,19 @@
+# CT images (too large for Git)
+*.tif
+*.tiff
+*.raw
+*.nrrd
+*.zip
+
+# Image-sequence folders and analysis outputs
+*/
+!macros/
+!params/
+!docs/
+results/
+output/
+
+# Fiji / OS temporary files
+*.tmp
+Thumbs.db
+desktop.ini
