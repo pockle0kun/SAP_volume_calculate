@@ -1,0 +1,37 @@
+scan,column,replicate,basis,note
+CT_20261106_013224,0,ring,visual,
+CT_20261106_013224,1,card,visual,card1
+CT_20261106_013224,2,rubber,visual,single curved strip
+CT_20261109_224148,0,rubber,visual,
+CT_20261109_224148,1,ring,inferred,no marker seen (only 1.6 mm above lid in stack); only member of the set left
+CT_20261109_224148,2,card,visual,card1
+CT_20261113_001851,0,rubber,visual,
+CT_20261113_001851,1,card,inferred,white crescent beside pin; only member of the set left
+CT_20261113_001851,2,ring,visual,
+CT_20261106_020657,0,rubber,visual,
+CT_20261106_020657,1,unknown,unknown,no marker seen (only 1.3 mm above lid in stack); ring or card
+CT_20261106_020657,2,unknown,unknown,no marker seen; ring or card
+CT_20261109_231251,0,card,visual,card2 (two strips)
+CT_20261109_231251,1,rubber,visual,
+CT_20261109_231251,2,ring,inferred,no marker seen; only member of the set left
+CT_20261113_005239,0,rubber,visual,
+CT_20261113_005239,1,card,inferred,thin arcs; low confidence
+CT_20261113_005239,2,ring,visual,tape hugging pin (+ a straight strip)
+CT_20261118_012857,0,ring,visual,
+CT_20261118_012857,1,rubber,inferred,arcs along wall + white crescent; auto=rubber
+CT_20261118_012857,2,card,visual,card1
+CT_20261110_183350,0,card,visual,card2 (two strips)
+CT_20261110_183350,1,rubber,visual,
+CT_20261110_183350,2,none,visual,
+CT_20261114_013552,0,rubber,visual,
+CT_20261114_013552,1,none,visual,
+CT_20261114_013552,2,card,visual,card count unclear
+CT_20261114_082016,0,rubber,visual,
+CT_20261114_082016,1,none,visual,only 2.2 mm above lid in stack
+CT_20261114_082016,2,card,visual,small strips; card count unclear
+CR_20261110_190345,0,rubber,visual,
+CR_20261110_190345,1,ring,visual,
+CR_20261110_190345,2,card,visual,card1
+CT_20261114_020221,0,ring,visual,
+CT_20261114_020221,1,rubber,visual,
+CT_20261114_020221,2,card,visual,card1

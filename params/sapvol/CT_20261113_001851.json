@@ -1,0 +1,224 @@
+{
+ "scan": "CT_20261113_001851",
+ "created": "2026-11-28T16:12:26",
+ "script": "sapvol_prepare.py 1.0 (2026-11-28)",
+ "n_slices": 716,
+ "crop_half_px": 363,
+ "params": {
+  "voxel_um": 28.0,
+  "tube_wall_mm": 2.09,
+  "lid_thickness_mm": 2.06,
+  "opening_radius_um": 114.0,
+  "smooth_sigma_vox": 1.0,
+  "mesh_thickness_mm": 0.06
+ },
+ "otsu_bin4": 1724.677734375,
+ "gel_ref": 2724.1106770833335,
+ "air_ref": 663.452880859375,
+ "threshold": 1693.7817789713542,
+ "threshold_rule": "ISO-50 = (gel_ref + air_ref)/2 on gaussian(sigma=smooth_sigma_vox)",
+ "pedestal": {
+  "source": "measured",
+  "level": 1504.185791015625,
+  "air": 663.452880859375,
+  "block_px": 16,
+  "outside_blocks": 2838,
+  "n_candidates": 2832,
+  "plane": [
+   -0.0006558637762261876,
+   -0.00029533451242929676,
+   713.8357616639362
+  ],
+  "threshold": 1083.8193359375,
+  "n_points": 2763,
+  "inlier_frac": 0.16,
+  "rms_vox": 0.91,
+  "z_at_centre": 603.0,
+  "level_last_slice": 1645.5960693359375,
+  "area_frac": 0.739
+ },
+ "columns": [
+  {
+   "cx_b4": 333.4151816936797,
+   "cy_b4": 121.98464841189318,
+   "r_out_b4": 107.43595556613761,
+   "fit_rms_b4": 0.3004273777657053,
+   "cx": 1335,
+   "cy": 489,
+   "r_out_px": 428.8947199134304,
+   "r_in_px": 354.2518627705732,
+   "tube_fit_inlier_frac": 0.625,
+   "r_in_source": "outer_minus_wall",
+   "r_in_points": 0,
+   "lid_plane": [
+    -0.015039293100645749,
+    0.0060192093471826665,
+    152.22595190869788
+   ],
+   "lid_fit_rms_vox": 1.109871727010014,
+   "lid_fit_points": 583,
+   "lid_fit_inlier_frac": 0.76,
+   "lid_thickness_mm": 2.06,
+   "lid_bottom_source": "default",
+   "lid_bottom_points": 0,
+   "pin": {
+    "dx": -1.694146560313925,
+    "dy": 0.5265184422511027,
+    "r_px": 176.7507909158947
+   },
+   "air_ref": 644.45166015625,
+   "marker_auto": "ring",
+   "marker": "ring",
+   "marker_components": [
+    {
+     "kind": "ring",
+     "area_mm2": 96.62,
+     "r_mm": 7.52,
+     "cover_deg": 360.0,
+     "elong": 1.2,
+     "fill": 0.32
+    }
+   ],
+   "gel_ref": 2760.807373046875,
+   "pedestal_z_centre": 615.61,
+   "bottom_threshold": 2203.2017211914062,
+   "bottom_candidates": 968,
+   "bottom_plane": [
+    -0.0006558637762261876,
+    -0.00029533451242929676,
+    713.8357616639362
+   ],
+   "bottom_points": 905,
+   "bottom_area_frac": 0.726,
+   "bottom_z_centre": 712.82,
+   "bottom_source": "measured",
+   "index": 0,
+   "name": "20261113_001851_pH8_IS200_0cm_EFP_ring"
+  },
+  {
+   "cx_b4": 398.5878902409884,
+   "cy_b4": 409.74360135425076,
+   "r_out_b4": 108.5684807557127,
+   "fit_rms_b4": 1.2855460049676135,
+   "cx": 1596,
+   "cy": 1641,
+   "r_out_px": 429.0388760337908,
+   "r_in_px": 354.39601889093365,
+   "tube_fit_inlier_frac": 0.364,
+   "r_in_source": "outer_minus_wall",
+   "r_in_points": 0,
+   "lid_plane": [
+    -0.0017522438989852082,
+    0.0751490600995293,
+    206.0516551998915
+   ],
+   "lid_fit_rms_vox": 0.3897367613322101,
+   "lid_fit_points": 1270,
+   "lid_fit_inlier_frac": 0.867,
+   "lid_thickness_mm": 2.06,
+   "lid_bottom_source": "default",
+   "lid_bottom_points": 0,
+   "pin": {
+    "dx": -9.212962377169646,
+    "dy": -4.898716514049596,
+    "r_px": 78.31065232276457
+   },
+   "air_ref": 646.9319458007812,
+   "marker_auto": "CHECK_other+rubber",
+   "marker": "CHECK_other+rubber",
+   "marker_components": [
+    {
+     "kind": "other",
+     "area_mm2": 1.73,
+     "r_mm": 2.85,
+     "cover_deg": 65.0,
+     "elong": 1.8,
+     "fill": 0.35
+    },
+    {
+     "kind": "rubber",
+     "area_mm2": 4.2,
+     "r_mm": 2.62,
+     "cover_deg": 205.0,
+     "elong": 2.7,
+     "fill": 0.21
+    }
+   ],
+   "gel_ref": 2705.160400390625,
+   "pedestal_z_centre": 538.87,
+   "bottom_threshold": 2175.3782348632812,
+   "bottom_candidates": 1103,
+   "bottom_plane": [
+    -0.0006558637762261876,
+    -0.00029533451242929676,
+    713.8357616639362
+   ],
+   "bottom_points": 1012,
+   "bottom_area_frac": 0.812,
+   "bottom_z_centre": 712.3,
+   "bottom_source": "measured",
+   "index": 1,
+   "name": "20261113_001851_pH8_IS200_0cm_EFP_CHECK_other+rubber"
+  },
+  {
+   "cx_b4": 122.51194230787806,
+   "cy_b4": 355.59016655412256,
+   "r_out_b4": 108.65866572957039,
+   "fit_rms_b4": 1.4303479795283067,
+   "cx": 491,
+   "cy": 1424,
+   "r_out_px": 428.90022494143426,
+   "r_in_px": 354.2573677985771,
+   "tube_fit_inlier_frac": 0.36,
+   "r_in_source": "outer_minus_wall",
+   "r_in_points": 36,
+   "lid_plane": [
+    -0.02354536218714772,
+    -0.046769162860351196,
+    88.75790625928806
+   ],
+   "lid_fit_rms_vox": 0.4558183224924748,
+   "lid_fit_points": 1336,
+   "lid_fit_inlier_frac": 0.947,
+   "lid_thickness_mm": 2.045814662106626,
+   "lid_bottom_source": "measured",
+   "lid_bottom_points": 7197,
+   "lid_thickness_measured_mm": 2.045814662106626,
+   "lid_bottom_sd_um": 28.323741054181,
+   "pin": {
+    "dx": 11.387161269571038,
+    "dy": -5.943525939490712,
+    "r_px": 82.5685239197385
+   },
+   "air_ref": 698.9750366210938,
+   "marker_auto": "ring",
+   "marker": "ring",
+   "marker_components": [
+    {
+     "kind": "ring",
+     "area_mm2": 6.63,
+     "r_mm": 4.76,
+     "cover_deg": 290.0,
+     "elong": 1.1,
+     "fill": 0.09
+    }
+   ],
+   "gel_ref": 2706.3642578125,
+   "pedestal_z_centre": 625.72,
+   "bottom_threshold": 2175.9801635742188,
+   "bottom_candidates": 901,
+   "bottom_plane": [
+    -0.0006558637762261876,
+    -0.00029533451242929676,
+    713.8357616639362
+   ],
+   "bottom_points": 846,
+   "bottom_area_frac": 0.679,
+   "bottom_z_centre": 713.09,
+   "bottom_source": "measured",
+   "index": 2,
+   "name": "20261113_001851_pH8_IS200_0cm_EFP_ring"
+  }
+ ],
+ "elapsed_s": 61
+}
